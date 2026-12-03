@@ -8,10 +8,10 @@
       "sfx": "Single filter: section column only (Combat, Magic, Nature, Creature, Object, Stinger, Social)"
     },
     "counts": {
-      "music": 499,
+      "music": 517,
       "ambient": 65,
       "sfx": 89,
-      "total": 653
+      "total": 671
     },
     "all_mood_tags": [
       "chaotic",
@@ -334,6 +334,25 @@
       "faction_tags": [
         "orc"
       ],
+      "mastered": true
+    },
+    {
+      "id": "angry-blue-dragon",
+      "title": "Angry Blue Dragon",
+      "filename": "angry-blue-dragon.ogg",
+      "path": "sounds/music/battle-bgm/angry-blue-dragon.ogg",
+      "type": "music",
+      "audio_type": "instrumental",
+      "song_type": "Instrumental",
+      "mood_tags": [
+        "exciting"
+      ],
+      "setting_tags": [
+        "battle",
+        "dungeon"
+      ],
+      "intensity": "mid",
+      "faction_tags": [],
       "mastered": true
     },
     {
@@ -761,6 +780,25 @@
       "mastered": true
     },
     {
+      "id": "battle-with-a-blue-dragon",
+      "title": "Battle with a Blue Dragon",
+      "filename": "battle-with-a-blue-dragon.ogg",
+      "path": "sounds/music/battle-bgm/battle-with-a-blue-dragon.ogg",
+      "type": "music",
+      "audio_type": "instrumental",
+      "song_type": "Instrumental",
+      "mood_tags": [
+        "exciting"
+      ],
+      "setting_tags": [
+        "battle",
+        "dungeon"
+      ],
+      "intensity": "mid",
+      "faction_tags": [],
+      "mastered": true
+    },
+    {
       "id": "battle-with-a-red-dragon",
       "title": "Battle with a Red Dragon",
       "filename": "battle-with-a-red-dragon.ogg",
@@ -927,6 +965,44 @@
       ],
       "mastered": true,
       "has_lyrics": true
+    },
+    {
+      "id": "black-dragon-stalking",
+      "title": "Black Dragon Stalking",
+      "filename": "black-dragon-stalking.ogg",
+      "path": "sounds/music/suspense-bgm/black-dragon-stalking.ogg",
+      "type": "music",
+      "audio_type": "instrumental",
+      "song_type": "Instrumental",
+      "mood_tags": [
+        "suspense",
+        "tense"
+      ],
+      "setting_tags": [
+        "dungeon"
+      ],
+      "intensity": "mid",
+      "faction_tags": [],
+      "mastered": true
+    },
+    {
+      "id": "black-dragon-swamp",
+      "title": "Black Dragon Swamp",
+      "filename": "black-dragon-swamp.ogg",
+      "path": "sounds/music/battle-bgm/black-dragon-swamp.ogg",
+      "type": "music",
+      "audio_type": "instrumental",
+      "song_type": "Instrumental",
+      "mood_tags": [
+        "exciting"
+      ],
+      "setting_tags": [
+        "battle",
+        "dungeon"
+      ],
+      "intensity": "mid",
+      "faction_tags": [],
+      "mastered": true
     },
     {
       "id": "black-flames",
@@ -6360,10 +6436,86 @@
       "has_lyrics": true
     },
     {
+      "id": "red-dragon-attacks",
+      "title": "Red Dragon Attacks",
+      "filename": "red-dragon-attacks.ogg",
+      "path": "sounds/music/battle-bgm/red-dragon-attacks.ogg",
+      "type": "music",
+      "audio_type": "instrumental",
+      "song_type": "Instrumental",
+      "mood_tags": [
+        "exciting"
+      ],
+      "setting_tags": [
+        "battle",
+        "dungeon"
+      ],
+      "intensity": "high",
+      "faction_tags": [],
+      "mastered": true
+    },
+    {
+      "id": "red-dragon-flies",
+      "title": "Red Dragon Flies",
+      "filename": "red-dragon-flies.ogg",
+      "path": "sounds/music/battle-bgm/red-dragon-flies.ogg",
+      "type": "music",
+      "audio_type": "instrumental",
+      "song_type": "Instrumental",
+      "mood_tags": [
+        "exciting"
+      ],
+      "setting_tags": [
+        "battle",
+        "dungeon"
+      ],
+      "intensity": "high",
+      "faction_tags": [],
+      "mastered": true
+    },
+    {
       "id": "red-dragon-hunting",
       "title": "Red Dragon Hunting",
       "filename": "red-dragon-hunting.ogg",
       "path": "sounds/music/suspense-bgm/red-dragon-hunting.ogg",
+      "type": "music",
+      "audio_type": "instrumental",
+      "song_type": "Instrumental",
+      "mood_tags": [
+        "suspense",
+        "tense"
+      ],
+      "setting_tags": [
+        "dungeon"
+      ],
+      "intensity": "mid",
+      "faction_tags": [],
+      "mastered": true
+    },
+    {
+      "id": "red-dragon-stalking",
+      "title": "Red Dragon Stalking",
+      "filename": "red-dragon-stalking.ogg",
+      "path": "sounds/music/suspense-bgm/red-dragon-stalking.ogg",
+      "type": "music",
+      "audio_type": "instrumental",
+      "song_type": "Instrumental",
+      "mood_tags": [
+        "suspense",
+        "tense"
+      ],
+      "setting_tags": [
+        "dungeon"
+      ],
+      "intensity": "mid",
+      "faction_tags": [],
+      "mastered": true
+    },
+    {
+      "id": "red-dragon-stirring",
+      "title": "Red Dragon Stirring",
+      "filename": "red-dragon-stirring.ogg",
+      "path": "sounds/music/suspense-bgm/red-dragon-stirring.ogg",
       "type": "music",
       "audio_type": "instrumental",
       "song_type": "Instrumental",
@@ -7174,6 +7326,25 @@
       "has_lyrics": true
     },
     {
+      "id": "sneaking-black-dragon",
+      "title": "Sneaking Black Dragon",
+      "filename": "sneaking-black-dragon.ogg",
+      "path": "sounds/music/suspense-bgm/sneaking-black-dragon.ogg",
+      "type": "music",
+      "audio_type": "instrumental",
+      "song_type": "Instrumental",
+      "mood_tags": [
+        "suspense",
+        "tense"
+      ],
+      "setting_tags": [
+        "dungeon"
+      ],
+      "intensity": "mid",
+      "faction_tags": [],
+      "mastered": true
+    },
+    {
       "id": "sneaking-whimsy",
       "title": "Sneaking Whimsy",
       "filename": "sneaking-whimsy.ogg",
@@ -7910,6 +8081,25 @@
       "has_lyrics": true
     },
     {
+      "id": "the-anger-of-a-blue",
+      "title": "The Anger of a Blue",
+      "filename": "the-anger-of-a-blue.ogg",
+      "path": "sounds/music/battle-bgm/the-anger-of-a-blue.ogg",
+      "type": "music",
+      "audio_type": "instrumental",
+      "song_type": "Instrumental",
+      "mood_tags": [
+        "exciting"
+      ],
+      "setting_tags": [
+        "battle",
+        "dungeon"
+      ],
+      "intensity": "mid",
+      "faction_tags": [],
+      "mastered": true
+    },
+    {
       "id": "the-army-holds",
       "title": "The Army Holds",
       "filename": "the-army-holds.ogg",
@@ -7982,6 +8172,82 @@
         "dungeon"
       ],
       "intensity": "low",
+      "faction_tags": [],
+      "mastered": true
+    },
+    {
+      "id": "the-black-dragon-attacks",
+      "title": "The Black Dragon Attacks",
+      "filename": "the-black-dragon-attacks.ogg",
+      "path": "sounds/music/battle-bgm/the-black-dragon-attacks.ogg",
+      "type": "music",
+      "audio_type": "instrumental",
+      "song_type": "Instrumental",
+      "mood_tags": [
+        "exciting"
+      ],
+      "setting_tags": [
+        "battle",
+        "dungeon"
+      ],
+      "intensity": "mid",
+      "faction_tags": [],
+      "mastered": true
+    },
+    {
+      "id": "the-black-dragon-strikes",
+      "title": "The Black Dragon Strikes",
+      "filename": "the-black-dragon-strikes.ogg",
+      "path": "sounds/music/battle-bgm/the-black-dragon-strikes.ogg",
+      "type": "music",
+      "audio_type": "instrumental",
+      "song_type": "Instrumental",
+      "mood_tags": [
+        "exciting"
+      ],
+      "setting_tags": [
+        "battle",
+        "dungeon"
+      ],
+      "intensity": "mid",
+      "faction_tags": [],
+      "mastered": true
+    },
+    {
+      "id": "the-blue-dragon-attacks",
+      "title": "The Blue Dragon Attacks",
+      "filename": "the-blue-dragon-attacks.ogg",
+      "path": "sounds/music/battle-bgm/the-blue-dragon-attacks.ogg",
+      "type": "music",
+      "audio_type": "instrumental",
+      "song_type": "Instrumental",
+      "mood_tags": [
+        "exciting"
+      ],
+      "setting_tags": [
+        "battle",
+        "dungeon"
+      ],
+      "intensity": "mid",
+      "faction_tags": [],
+      "mastered": true
+    },
+    {
+      "id": "the-blue-dragon-flies",
+      "title": "The Blue Dragon Flies",
+      "filename": "the-blue-dragon-flies.ogg",
+      "path": "sounds/music/battle-bgm/the-blue-dragon-flies.ogg",
+      "type": "music",
+      "audio_type": "instrumental",
+      "song_type": "Instrumental",
+      "mood_tags": [
+        "exciting"
+      ],
+      "setting_tags": [
+        "battle",
+        "dungeon"
+      ],
+      "intensity": "mid",
       "faction_tags": [],
       "mastered": true
     },
@@ -8113,6 +8379,25 @@
       ],
       "mastered": true,
       "has_lyrics": true
+    },
+    {
+      "id": "the-court-of-the-blue",
+      "title": "the Court of the Blue",
+      "filename": "the-court-of-the-blue.ogg",
+      "path": "sounds/music/suspense-bgm/the-court-of-the-blue.ogg",
+      "type": "music",
+      "audio_type": "instrumental",
+      "song_type": "Instrumental",
+      "mood_tags": [
+        "suspense",
+        "tense"
+      ],
+      "setting_tags": [
+        "dungeon"
+      ],
+      "intensity": "mid",
+      "faction_tags": [],
+      "mastered": true
     },
     {
       "id": "the-dawn-forgets",
@@ -8512,6 +8797,25 @@
       "faction_tags": [],
       "mastered": true,
       "has_lyrics": true
+    },
+    {
+      "id": "the-royal-blue",
+      "title": "The Royal Blue",
+      "filename": "the-royal-blue.ogg",
+      "path": "sounds/music/suspense-bgm/the-royal-blue.ogg",
+      "type": "music",
+      "audio_type": "instrumental",
+      "song_type": "Instrumental",
+      "mood_tags": [
+        "suspense",
+        "tense"
+      ],
+      "setting_tags": [
+        "dungeon"
+      ],
+      "intensity": "mid",
+      "faction_tags": [],
+      "mastered": true
     },
     {
       "id": "the-royal-dao",
@@ -10016,6 +10320,26 @@
       "mastered": true
     },
     {
+      "id": "wagons-rolling-out",
+      "title": "Wagons Rolling Out",
+      "filename": "wagons-rolling-out.ogg",
+      "path": "sounds/music/peaceful-bgm/wagons-rolling-out.ogg",
+      "type": "music",
+      "audio_type": "instrumental",
+      "song_type": "Instrumental",
+      "mood_tags": [
+        "peaceful",
+        "mysterious"
+      ],
+      "setting_tags": [
+        "weird west",
+        "village"
+      ],
+      "intensity": "mid",
+      "faction_tags": [],
+      "mastered": true
+    },
+    {
       "id": "wait-for-it",
       "title": "Wait for It",
       "filename": "wait-for-it.ogg",
@@ -10076,6 +10400,26 @@
         "wilderness",
         "dungeon",
         "ruins"
+      ],
+      "intensity": "mid",
+      "faction_tags": [],
+      "mastered": true
+    },
+    {
+      "id": "walking-the-wagons",
+      "title": "Walking the Wagons",
+      "filename": "walking-the-wagons.ogg",
+      "path": "sounds/music/peaceful-bgm/walking-the-wagons.ogg",
+      "type": "music",
+      "audio_type": "instrumental",
+      "song_type": "Instrumental",
+      "mood_tags": [
+        "peaceful",
+        "mysterious"
+      ],
+      "setting_tags": [
+        "weird west",
+        "village"
       ],
       "intensity": "mid",
       "faction_tags": [],
